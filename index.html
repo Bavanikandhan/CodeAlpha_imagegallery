@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Image Gallery</h1>
+        
+        <!-- Filter Buttons -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="city">City</button>
+            <button class="filter-btn" data-filter="animals">Animals</button>
+            <button class="filter-btn" data-filter="food">Food</button>
+        </div>
+        
+        <!-- Image Gallery Grid -->
+        <div class="gallery">
+            <div class="gallery-item" data-category="nature">
+                <img src="https://picsum.photos/400/300?random=1" alt="Nature Image 1">
+                <div class="overlay">
+                    <h3>Mountain View</h3>
+                    <p>Nature</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="city">
+                <img src="https://picsum.photos/400/300?random=2" alt="City Image 1">
+                <div class="overlay">
+                    <h3>Urban Life</h3>
+                    <p>City</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="animals">
+                <img src="https://picsum.photos/400/300?random=3" alt="Animal Image 1">
+                <div class="overlay">
+                    <h3>Wildlife</h3>
+                    <p>Animals</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="food">
+                <img src="https://picsum.photos/400/300?random=4" alt="Food Image 1">
+                <div class="overlay">
+                    <h3>Culinary Art</h3>
+                    <p>Food</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="nature">
+                <img src="https://picsum.photos/400/300?random=5" alt="Nature Image 2">
+                <div class="overlay">
+                    <h3>Sunset</h3>
+                    <p>Nature</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="city">
+                <img src="https://picsum.photos/400/300?random=6" alt="City Image 2">
+                <div class="overlay">
+                    <h3>Night Lights</h3>
+                    <p>City</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="animals">
+                <img src="https://picsum.photos/400/300?random=7" alt="Animal Image 2">
+                <div class="overlay">
+                    <h3>Birds</h3>
+                    <p>Animals</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="food">
+                <img src="https://picsum.photos/400/300?random=8" alt="Food Image 2">
+                <div class="overlay">
+                    <h3>Delicious</h3>
+                    <p>Food</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="nature">
+                <img src="https://picsum.photos/400/300?random=9" alt="Nature Image 3">
+                <div class="overlay">
+                    <h3>Forest</h3>
+                    <p>Nature</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="city">
+                <img src="https://picsum.photos/400/300?random=10" alt="City Image 3">
+                <div class="overlay">
+                    <h3>Buildings</h3>
+                    <p>City</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="animals">
+                <img src="https://picsum.photos/400/300?random=11" alt="Animal Image 3">
+                <div class="overlay">
+                    <h3>Marine Life</h3>
+                    <p>Animals</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="food">
+                <img src="https://picsum.photos/400/300?random=12" alt="Food Image 3">
+                <div class="overlay">
+                    <h3>Fruits</h3>
+                    <p>Food</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close">&times;</button>
+        <button class="lightbox-prev" id="lightbox-prev">&#10094;</button>
+        <button class="lightbox-next" id="lightbox-next">&#10095;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightbox-img">
+            <h3 id="lightbox-title"></h3>
+            <p id="lightbox-category"></p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
